@@ -55,6 +55,12 @@ PROJECTS = [
 <li>A step-by-step workbook with a shopping list, assembly, wiring, tests, and troubleshooting so other offices can build a second or third machine.</li>
 </ul>"""),
         ],
+        "videos_title": "In action",
+        "videos": [
+            ("chuck-test-run", "A test run: the probe lowers into a small food sample while the screen shows live readings."),
+            ("chuck-test-short", "A short run, with the display showing force and displacement."),
+            ("chuck-test-long", "A full-length test, 71 seconds."),
+        ],
         "galleries": [
             ("The machine", [
                 ("chuck/sample-test.jpg", "A white probe on the load cell pressing into a cube of food on the fixture plate, with a printed arched crosshead above.", "Testing a food sample: the load cell and probe press down on a cube of food on the fixture plate."),
@@ -498,6 +504,13 @@ def project(p, i):
             for src, alt, cap in items)
         title = f'<h2>{e(g_title)}</h2>' if g_title else ""
         gal += f'<section class="gallery">{title}<div class="gal-grid">{figs}</div></section>\n'
+    vid = ""
+    if p.get("videos"):
+        vs = "\n".join(
+            f'<figure><video controls muted playsinline preload="metadata" poster="{root}assets/video/{n}.jpg" aria-label="{e(c)}">'
+            f'<source src="{root}assets/video/{n}.mp4" type="video/mp4"></video><figcaption>{e(c)}</figcaption></figure>'
+            for n, c in p["videos"])
+        vid = f'<section class="gallery videos"><h2>{e(p.get("videos_title", "Video"))}</h2><div class="gal-grid">{vs}</div></section>'
     emb = ""
     if p.get("embeds"):
         parts = []
@@ -537,6 +550,7 @@ def project(p, i):
 {links}
   </div>
 {emb}
+{vid}
 {gal}
   <nav class="next" aria-label="Next project"><a href="{root}work/{nxt['slug']}/index.html"><span>Next project</span>{e(nxt['title'])} &rarr;</a></nav>
 </div>
