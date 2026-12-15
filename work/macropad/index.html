@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Macropads: Physical Keyboard Add-Ons | Caroline Vooss</title>
+<meta name="description" content="A six-key shortcut pad that stops new makerspace staff from forgetting the one button that matters.">
+<meta property="og:title" content="Macropads: Physical Keyboard Add-Ons | Caroline Vooss">
+<meta property="og:description" content="A six-key shortcut pad that stops new makerspace staff from forgetting the one button that matters.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="../../index.html">Caroline Vooss</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <nav id="nav-links" class="links" aria-label="Main">
+      <a href="../../work/index.html" aria-current="page">Work</a>
+      <a href="../../about/index.html">About</a>
+      <a href="../../contact/index.html">Contact</a>
+      
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="page-head" style="background:#BFE6F7">
+  <div class="wrap">
+    <p class="crumb"><a href="../../work/index.html">&larr; All work</a></p>
+    <p class="tags">Electronics &middot; Makerspace</p>
+    <h1>Macropads: Physical Keyboard Add-Ons</h1>
+    <p class="lead">A six-key shortcut pad that stops new makerspace staff from forgetting the one button that matters.</p>
+  </div>
+</section>
+<div class="wrap">
+  <dl class="titleblock">
+    <div><dt>Date</dt><dd>September 2025</dd></div>
+    <div><dt>Context</dt><dd>Northeastern FYELIC</dd></div>
+    <div><dt>Role</dt><dd>Soldered, programmed, and documented</dd></div>
+    <div><dt>Tools</dt><dd>Raspberry Pi Pico, CircuitPython, soldering, 3D printing (multi-color AMS)</dd></div>
+    <div class="key"><dt>Keys</dt><dd>6</dd></div>
+  </dl>
+  <div class="project-body">
+<section class="prose"><h2>The problem</h2>
+<p>New makerspace employees routinely forgot to press vital buttons when operating the laser cutters and 3D printers, such as "Delete Duplicates" for the former and "Place on Face" for the latter.</p>
+</section>
+<section class="prose"><h2>The solution</h2>
+<p>I soldered Cherry MX-compatible keyboard switches into a 3D printed keypad case and connected them to a Raspberry Pi Pico microcontroller. I wrote CircuitPython code that makes the keypad type commands on behalf of the computer's keyboard, and changed hotkey controls within the software where needed.</p>
+<p>I also wrote documentation so the pad can be maintained, or rebuilt, when I am not available.</p>
+</section>
+
+  </div>
+<section class="embeds"><h2>Documentation</h2><div class="embed pdf"><iframe src="../../assets/docs/macropad-guide.pdf#view=FitH" title="A Guide to Creating, Maintaining, and Using Macropads (PDF, 8 pages)" loading="lazy"></iframe><p class="embed-cap">A Guide to Creating, Maintaining, and Using Macropads, last updated 9/23/25. <a href="../../assets/docs/macropad-guide.pdf">Open the PDF</a></p></div></section>
+<section class="gallery"><h2>Versions</h2><div class="gal-grid"><figure><img src="../../assets/img/macropad/v1.jpg" alt="The first macropad with plain white keycaps labeled with letters." loading="lazy"><figcaption>Version 1 with basic keycaps.</figcaption></figure>
+<figure><img src="../../assets/img/macropad/final.jpg" alt="The final macropad with printed icon keycaps." loading="lazy"><figcaption>Final version with keycaps printed using an AMS multi-color system.</figcaption></figure>
+<figure><img src="../../assets/img/macropad/internals.jpg" alt="The open macropad case with wires and a Raspberry Pi Pico." loading="lazy"><figcaption>Internal wiring and soldering of the keys and the Raspberry Pi Pico.</figcaption></figure></div></section>
+
+  <nav class="next" aria-label="Next project"><a href="../../work/signage/index.html"><span>Next project</span>Makerspace Signage &rarr;</a></nav>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap foot">
+    <div>
+      <p class="foot-name">Caroline Vooss</p>
+      <p>Mechanical Engineering, Northeastern University. Minor in Experience Design.</p>
+    </div>
+    <p class="foot-links"><a href="mailto:vooss.c@northeastern.edu">Email</a> <a href="https://www.linkedin.com/in/cvooss">LinkedIn</a> <a href="https://github.com/cvooss">GitHub</a></p>
+  </div>
+</footer>
+<script src="../../assets/js/main.js"></script>
+</body>
+</html>

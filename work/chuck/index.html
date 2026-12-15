@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CHUCK: A Universal Testing Machine | Caroline Vooss</title>
+<meta name="description" content="A lab-built force tester for food samples, made on a small budget and documented so other offices can build their own.">
+<meta property="og:title" content="CHUCK: A Universal Testing Machine | Caroline Vooss">
+<meta property="og:description" content="A lab-built force tester for food samples, made on a small budget and documented so other offices can build their own.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="../../index.html">Caroline Vooss</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <nav id="nav-links" class="links" aria-label="Main">
+      <a href="../../work/index.html" aria-current="page">Work</a>
+      <a href="../../about/index.html">About</a>
+      <a href="../../contact/index.html">Contact</a>
+      
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="page-head" style="background:#BFE6F7">
+  <div class="wrap">
+    <p class="crumb"><a href="../../work/index.html">&larr; All work</a></p>
+    <p class="tags">Mechanical &middot; Electronics</p>
+    <h1>CHUCK: A Universal Testing Machine</h1>
+    <p class="lead">A lab-built force tester for food samples, made on a small budget and documented so other offices can build their own.</p>
+  </div>
+</section>
+<div class="wrap">
+  <dl class="titleblock">
+    <div><dt>Date</dt><dd>Summer 2026</dd></div>
+    <div><dt>Context</dt><dd>Cuisinart, Advanced Concepts Engineering</dd></div>
+    <div><dt>Role</dt><dd>Mechanical design, CAD, electronics, documentation</dd></div>
+    <div><dt>Tools</dt><dd>SolidWorks, Arduino, 3D printing (PLA/PETG)</dd></div>
+    <div class="key"><dt>Est. cost to build</dt><dd>$431</dd></div>
+  </dl>
+  <div class="project-body">
+<section class="prose"><h2>The problem</h2>
+<p>Testing how well an appliance performs means measuring the force it applies to real samples. A commercial universal testing machine was out of budget, and the team needed one that was reliable, automatic, and simple enough for other offices to copy.</p>
+<p>CHUCK stands for <strong>Calculated Hardness Under Controlled Dynamics</strong>. It applies a controlled force or displacement to a sample and records the result.</p>
+</section>
+<section class="prose"><h2>My role</h2>
+<p>I designed the mechanical system and modeled every custom part in SolidWorks. I worked with other engineers to program the controls, and I wrote the build workbook that lets other offices make their own.</p>
+</section>
+<section class="prose"><h2>How it works</h2>
+<ul>
+<li><strong>Drive:</strong> a NEMA 23 stepper motor and driver move a carriage along a linear rail.</li>
+<li><strong>Sensing:</strong> an S-type load cell and amplifier read force, and two limit switches set the travel bounds.</li>
+<li><strong>Controls:</strong> an Arduino Uno with a small color touchscreen shield runs a state-machine interface. The carriage homes against a limit switch before any test can start.</li>
+<li><strong>Structure:</strong> a plywood base, steel guide rods, and 3D-printed PLA and PETG parts. The printed electronics box doubles as the rail's mounting bracket, so there is no separate metal frame.</li>
+</ul>
+</section>
+<section class="prose"><h2>Design decisions</h2>
+<ul>
+<li><strong>Sized for the real job.</strong> Food samples should never exceed about 100 N. I chose a 50 kg load cell on purpose, so the machine has headroom if stronger tests come up later. If they do, the printed parts can be reprinted in SLA.</li>
+<li><strong>Triangle to arch.</strong> My CAD started with a triangular top plate. The built machine uses an arched one, which used less material and was stronger once outer ribs were added.</li>
+<li><strong>Printed box as the frame.</strong> Skipping the aluminum extrusion cut cost and assembly time, and the box already had to house the electronics.</li>
+</ul>
+</section>
+<section class="prose"><h2>Building and testing</h2>
+<p>Each build stage ends with a quick check before moving on. I calibrated the load cell on the bench with known weights, using two different weights to confirm it tracked across the range, before mounting it. Power rails were checked with a multimeter, the three ground nets were checked for continuity, and the limit switches were verified before any motorized move. A final integration check confirms homing, tare, a short test cycle, and that both limit switches stop motion immediately.</p>
+</section>
+<section class="prose"><h2>Result</h2>
+<ul>
+<li>A working machine for testing appliance performance, built for an estimated <strong>$431</strong> before tax and shipping.</li>
+<li>A step-by-step workbook with a shopping list, assembly, wiring, tests, and troubleshooting so other offices can build a second or third machine.</li>
+</ul>
+</section>
+
+  </div>
+
+<section class="gallery"><h2>The machine</h2><div class="gal-grid"><figure><img src="../../assets/img/chuck/sample-test.jpg" alt="A white probe on the load cell pressing into a cube of food on the fixture plate, with a printed arched crosshead above." loading="lazy"><figcaption>Testing a food sample: the load cell and probe press down on a cube of food on the fixture plate.</figcaption></figure>
+<figure><img src="../../assets/img/chuck/round-tip.jpg" alt="The testing machine with a rounded white probe attached under the load cell." loading="lazy"><figcaption>Full machine with a rounded probe.</figcaption></figure>
+<figure><img src="../../assets/img/chuck/pin-tip.jpg" alt="The testing machine with a thin pin-shaped probe attached under the load cell." loading="lazy"><figcaption>Pin-style probe.</figcaption></figure>
+<figure><img src="../../assets/img/chuck/wedge-tip.jpg" alt="The testing machine with a wedge-shaped white probe attached under the load cell." loading="lazy"><figcaption>Wedge-style probe.</figcaption></figure>
+<figure><img src="../../assets/img/chuck/rear.jpg" alt="Rear view of the machine showing the stepper motor, printed top plate, screw, and the large printed electronics box." loading="lazy"><figcaption>Rear view: the printed electronics box holds the wiring and doubles as the rail&#x27;s mounting bracket.</figcaption></figure>
+<figure><img src="../../assets/img/chuck/triangle-plate.jpg" alt="The testing machine with a triangular printed top plate above the stepper motor." loading="lazy"><figcaption>A build with the triangular top plate.</figcaption></figure></div></section>
+<section class="gallery"><h2>Electronics</h2><div class="gal-grid"><figure><img src="../../assets/img/chuck/wiring-overview.jpg" alt="Full wiring diagram showing the Arduino, driver, load cell amplifier, limit switches, stepper motor, and power supplies." loading="lazy"><figcaption>Full system wiring, with three labeled ground nets.</figcaption></figure>
+<figure><img src="../../assets/img/chuck/wiring-driver.jpg" alt="Stepper driver terminals labeled with the Arduino pins and ground nets they connect to." loading="lazy"><figcaption>Stepper driver connections.</figcaption></figure>
+<figure><img src="../../assets/img/chuck/wiring-loadcell-amp.jpg" alt="Load cell amplifier board labeled with its load cell outputs and Arduino inputs." loading="lazy"><figcaption>Load cell amplifier connections.</figcaption></figure></div></section>
+
+  <nav class="next" aria-label="Next project"><a href="../../work/biobus/index.html"><span>Next project</span>BioBus Interactive Museum Exhibit &rarr;</a></nav>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="wrap foot">
+    <div>
+      <p class="foot-name">Caroline Vooss</p>
+      <p>Mechanical Engineering, Northeastern University. Minor in Experience Design.</p>
+    </div>
+    <p class="foot-links"><a href="mailto:vooss.c@northeastern.edu">Email</a> <a href="https://www.linkedin.com/in/cvooss">LinkedIn</a> <a href="https://github.com/cvooss">GitHub</a></p>
+  </div>
+</footer>
+<script src="../../assets/js/main.js"></script>
+</body>
+</html>
