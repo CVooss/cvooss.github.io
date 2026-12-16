@@ -2,12 +2,26 @@
 
 Caroline Vooss's portfolio. Plain HTML, CSS, and a little JavaScript, served by GitHub Pages.
 
-## Edit content
-Project text, tags, and images live in `tools/build.py`. After editing, regenerate the pages:
+## How to edit
+The HTML files are the site. Edit them directly:
 
-    python3 tools/build.py
+| Page | File |
+|---|---|
+| Home | `index.html` |
+| Work (all projects) | `work/index.html` |
+| A project | `work/<project-name>/index.html` |
+| About | `about/index.html` |
+| Contact | `contact/index.html` |
 
-Images go in `assets/img/<project>/`. To show Resume buttons, add your resume PDF (without a phone number) as `assets/Caroline-Vooss-Resume.pdf` and rerun the command.
+Open a file in any text editor (or click the pencil icon on github.com), change the words **between** the `<` `>` tags, and save. Don't change the tags themselves.
+
+Colors and fonts are all in `assets/css/style.css` (the `:root` block at the top).
+Images go in `assets/img/<project>/`, videos in `assets/video/`, PDFs in `assets/docs/`.
+
+The nav and footer are repeated on every page, so a change to them needs making on each page.
+
+## Publish
+Commit and push (GitHub Desktop: write a summary, click Commit, then Push origin). The site updates in a minute or two.
 
 ## Preview locally
 
