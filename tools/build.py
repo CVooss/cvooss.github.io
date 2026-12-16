@@ -83,7 +83,7 @@ PROJECTS = [
         "title": "BioBus Interactive Museum Exhibit",
         "short": "A sustainability game for kids ages 6 to 12, built under $100: match power cells to power sources and drive a bus to the finish line.",
         "date": "February to April 2024",
-        "org": "Northeastern GE 1501/1502 final project",
+        "org": "Northeastern University GE 1501/1502 final project",
         "role": "Led ideation and mechanical design; built the frame, game pieces, and conveyor",
         "tools": "3D printing, laser and vinyl cutting, woodshop, MATLAB, Arduino IDE, C++, RFID",
         "tags": ["Experience Design", "Mechanical", "Electronics"],
@@ -122,7 +122,7 @@ PROJECTS = [
         "title": "First-Year Engineering MicroPython Curriculum",
         "short": "A 70-page instruction booklet that taught 850+ first-year engineers to use Raspberry Pi Picos, and moved the department off C++.",
         "date": "July to August 2025",
-        "org": "Northeastern FYELIC, co-op",
+        "org": "Northeastern University FYELIC, co-op",
         "role": "Wrote the content, made the wiring diagrams, edited and wrote the code",
         "tools": "MicroPython, Raspberry Pi Pico, Canva, GitHub",
         "tags": ["Teaching", "Electronics"],
@@ -132,7 +132,7 @@ PROJECTS = [
         "card_alt": "Cover of the Raspberry Pi Pico Instruction Booklet",
         "featured": True,
         "sections": [
-            ("The task", """<p>As the co-op at Northeastern's First-Year Engineering Learning and Innovation Center (FYELIC), my largest project was a booklet that teaches first-year engineering students to use their Raspberry Pi Pico microcontrollers with MicroPython.</p>"""),
+            ("The task", """<p>As the co-op at Northeastern University's First-Year Engineering Learning and Innovation Center (FYELIC), my largest project was a booklet that teaches first-year engineering students to use their Raspberry Pi Pico microcontrollers with MicroPython.</p>"""),
             ("What I did", """<ul>
 <li>Wrote all of the content and created the wiring diagrams.</li>
 <li>Edited existing code or wrote my own for the FYELIC GitHub repository.</li>
@@ -143,7 +143,7 @@ PROJECTS = [
         ],
         "gallery_title": "",
         "gallery": [
-            ("micropython/cover.jpg", "Cover of the Raspberry Pi Pico Instruction Booklet for Northeastern First-Year Engineering.", "The booklet cover."),
+            ("micropython/cover.jpg", "Cover of the Raspberry Pi Pico Instruction Booklet for Northeastern University First-Year Engineering.", "The booklet cover."),
         ],
         "links": [
             ("Python code on GitHub", "https://github.com/fyelic/fyelic-micropython"),
@@ -159,7 +159,7 @@ PROJECTS = [
         "title": "Multiboard Makerspace Renovation",
         "short": "A modular wall organization system that turned a crowded tool wall into a clear, easy-to-use display, then spread to four more spaces.",
         "date": "August 2025 to present",
-        "org": "Northeastern FYELIC",
+        "org": "Northeastern University FYELIC",
         "role": "Designed custom brackets and holders",
         "tools": "OnShape, Shapr3D, 3D printing",
         "tags": ["Makerspace", "Design"],
@@ -185,7 +185,7 @@ PROJECTS = [
         "title": "Grab & Go Wire Organizer",
         "short": "Five prototypes to fix \"jumper wire spaghetti\": a stackable organizer that students can grab a bundle of wires from.",
         "date": "August 2025, revised November 2025",
-        "org": "Northeastern FYELIC",
+        "org": "Northeastern University FYELIC",
         "role": "Redesigned, modeled, prototyped, and tested",
         "tools": "OnShape, 3D printing, laser cutting",
         "tags": ["Makerspace", "Mechanical"],
@@ -218,7 +218,7 @@ PROJECTS = [
         "title": "Macropads: Physical Keyboard Add-Ons",
         "short": "A six-key shortcut pad that stops new makerspace staff from forgetting the one button that matters.",
         "date": "September 2025",
-        "org": "Northeastern FYELIC",
+        "org": "Northeastern University FYELIC",
         "role": "Soldered, programmed, and documented",
         "tools": "Raspberry Pi Pico, CircuitPython, soldering, 3D printing (multi-color AMS)",
         "tags": ["Electronics", "Makerspace"],
@@ -249,7 +249,7 @@ PROJECTS = [
         "title": "Makerspace Signage",
         "short": "Tactile, legible, sometimes silly signs that help first-years find resources and follow safety rules.",
         "date": "September to November 2025",
-        "org": "Northeastern FYELIC",
+        "org": "Northeastern University FYELIC",
         "role": "Designed and fabricated every sign",
         "tools": "Adobe Illustrator, LightBurn, laser cutting, Cricut, Adobe Fresco",
         "tags": ["Experience Design", "Makerspace"],
@@ -281,7 +281,7 @@ PROJECTS = [
         "title": "Custom Arduino Case",
         "short": "A laser-cut case for an Arduino-compatible board, styled as a Polaroid camera.",
         "date": "February 2024",
-        "org": "Northeastern GE 1501/1502",
+        "org": "Northeastern University GE 1501/1502",
         "role": "Designed, modeled, laser cut, assembled, and finished",
         "tools": "AutoCAD, laser cutting, wood and acrylic",
         "tags": ["Mechanical", "Experience Design"],
@@ -292,7 +292,7 @@ PROJECTS = [
         "featured": False,
         "sections": [
             ("The assignment", """<p>Students had to model, assemble, and finish their own Arduino cases. The cases had to be laser cut, secure the microcontroller, and leave every port and the built-in LED accessible. We were encouraged to make them personal.</p>
-<p>My inspiration came from a photography class I took in Italy the semester before, so I modeled mine after a Polaroid camera. I also got trained at Northeastern's EXP Makerspace on the laser cutter, so I could cut the pieces myself instead of asking the student-workers to.</p>"""),
+<p>My inspiration came from a photography class I took in Italy the semester before, so I modeled mine after a Polaroid camera. I also got trained at Northeastern University's EXP Makerspace on the laser cutter, so I could cut the pieces myself instead of asking the student-workers to.</p>"""),
             ("From the project memo", """<blockquote><p>I reverted to the original design, re-cutting with wood of the correct thickness. The slot measurements were better aligned than other iterations, however they weren't perfect. I re-evaluated my initial measurements and found they were too small. I then changed the measurements on the most recent file and cut it out once on scrap &#8539;" MDF wood in order to double-check the design fit the way I had intended for it to be, and then cut it again from the &#8539;" plywood. After securing the wood and acrylic pieces with masking tape, I realized that the board was fully secure in the x- and y-axes, however there was a &frac14;" gap in the z-axis. I resolved this by stacking 2 additional copies atop the acrylic insert to reduce this gap as much as possible, and then fine-tuned the space by wedging small pieces of paper between the acrylic and wood. The wooden pieces were then permanently conjoined with wood glue, while the magnets fit into their assigned holes perfectly and were secured with super glue. The case was then carefully sanded, painted and accessorized to resemble a camera.</p><footer>Written February 13, 2024</footer></blockquote>"""),
         ],
         "gallery_title": "Process and finished case",
@@ -313,6 +313,8 @@ PROJECTS = [
         ],
     },
 ]
+
+PROJECTS.sort(key=lambda p: p["slug"] == "biobus")  # BioBus goes last
 
 FILTERS = ["Mechanical", "Electronics", "Experience Design", "Teaching", "Makerspace"]
 
@@ -345,7 +347,7 @@ def nav(root, current):
         cur = ' aria-current="page"' if key == current else ""
         return f'<a href="{root}{href}"{cur}>{label}</a>'
 
-    resume = f'<a class="nav-resume" href="{root}{RESUME}">Resume</a>' if HAS_RESUME else ""
+    resume = f'<a href="{root}{RESUME}">Resume</a>' if HAS_RESUME else ""
     return f"""<body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
@@ -412,22 +414,13 @@ def home():
     root = ""
     featured = [p for p in PROJECTS if p["featured"]]
     cards = "\n".join(card(p, root) for p in featured)
-    resume_btn = f'<a class="btn btn-ghost" href="{RESUME}">Download resume</a>' if HAS_RESUME else ""
+    resume_btn = f'<a class="btn btn-ghost" href="{RESUME}">View resume</a>' if HAS_RESUME else ""
     body = f"""<section class="hero">
   <div class="wrap">
-    <p class="pill">Seeking next co-op opportunity</p>
+    <p class="pill">Seeking my next co-op opportunity</p>
     <h1>I design and build things people <mark>enjoy using</mark>.</h1>
-    <p class="lead">Mechanical engineering student with a minor in Experience Design at Northeastern. I like mechanisms, makerspaces, and anything with a theme.</p>
+    <p class="lead">Mechanical Engineering student with a minor in Experience Design at Northeastern University. I like mechanisms&hellip; and anything with a story to tell.</p>
     <p class="cta"><a class="btn" href="work/index.html">See my work</a> {resume_btn}</p>
-  </div>
-</section>
-
-<section class="stats" aria-label="By the numbers">
-  <div class="wrap stat-row">
-    <div><span class="stat">850+</span><span class="stat-label">students supported per semester</span></div>
-    <div><span class="stat">50+</span><span class="stat-label">student workers trained</span></div>
-    <div><span class="stat">$5,000</span><span class="stat-label">in grant funding secured</span></div>
-    <div><span class="stat">$431</span><span class="stat-label">to build a CHUCK testing machine</span></div>
   </div>
 </section>
 
@@ -442,6 +435,15 @@ def home():
   </div>
 </section>
 
+<section class="stats" aria-label="By the numbers">
+  <div class="wrap stat-row">
+    <div><span class="stat">850+</span><span class="stat-label">students supported per semester at FYELIC</span></div>
+    <div><span class="stat">50+</span><span class="stat-label">student workers trained</span></div>
+    <div><span class="stat">$14,569</span><span class="stat-label">saved by building a materials testing machine</span></div>
+    <div><span class="stat">$5,000</span><span class="stat-label">in grant funding secured</span></div>
+  </div>
+</section>
+
 <section class="section">
   <div class="wrap">
     <div class="section-head"><h2>Featured work</h2><a href="work/index.html">All projects</a></div>
@@ -453,13 +455,13 @@ def home():
 
 <section class="section band">
   <div class="wrap">
-    <h2>Looking for a co-op who can prototype, test, and explain it clearly?</h2>
+    <h2>Looking for a co-op who can prototype, test, and explain it clearly? You just found them.</h2>
     <p class="cta"><a class="btn" href="mailto:{EMAIL}">{EMAIL}</a></p>
   </div>
 </section>
 """
     write("index.html", head("Caroline Vooss | Mechanical Engineering & Experience Design",
-                              "Northeastern mechanical engineering student with a minor in Experience Design, seeking co-ops. Mechanical design, prototyping, and experience design.", root)
+                              "Northeastern University Mechanical Engineering student with a minor in Experience Design, seeking co-ops. Mechanical design, prototyping, and experience design.", root)
           + nav(root, "home") + body + footer(root))
 
 
@@ -561,19 +563,20 @@ def project(p, i):
 
 def about():
     root = "../"
-    resume_btn = f'<a class="btn btn-ghost" href="{root}{RESUME}">Download resume</a>' if HAS_RESUME else ""
+    resume_btn = f'<a class="btn btn-ghost" href="{root}{RESUME}">View resume</a>' if HAS_RESUME else ""
     body = f"""<section class="page-head">
   <div class="wrap">
     <h1>Hi, I'm Caroline.</h1>
-    <p class="lead">I'm a mechanical engineering student at Northeastern, with a minor in Experience Design. I like making things people can pick up, use, and enjoy.</p>
+    <p class="lead">I'm a Mechanical Engineering student at Northeastern University, with a minor in Experience Design. I like making helpful things people enjoy using.</p>
   </div>
 </section>
 <section class="section tight">
   <div class="wrap two">
     <div class="prose">
-      <h2>Story</h2>
-      <p>At Cuisinart I worked with Industrial Design and Marketing on electric cookware, then built a testing machine for the team. At Northeastern's first-year makerspace, I help 850+ engineering students each semester use the tools safely, and I've trained other student workers and rewritten parts of the curriculum.</p>
-      <p>I'm drawn to universal design and themed entertainment, where mechanical engineering meets storytelling. I'm part of Northeastern's Theme Park Engineering Club, where I'm helping build a 1:50 scale themed ride for a competition at Hersheypark, with every design checked against ASTM F2291 standards. I also co-captain the NU women's water polo club.</p>
+      <h2>My story</h2>
+      <p>At Cuisinart, I worked with the industrial design and marketing teams to redesign electric cookware, and built a tailored materials testing machine for the team and other offices, which would normally cost $15,000+, for $431, just 3% of the commercial product cost.</p>
+      <p>At Northeastern University's First-Year Engineering Makerspace (FYELIC), I help over 850 students each semester, train dozens of student-workers, and have worked with professors to redesign portions of the first-year engineering curriculum.</p>
+      <p>I'm drawn to universal design and themed entertainment, where Mechanical Engineering meets playful and functional design. As a member of NU TPEC, I contribute to the building of a 1:50 scale themed ride to be entered in a competition held at Hersheypark. I also co-captain the NU championship-winning women's water polo club.</p>
       <p class="cta"><a class="btn" href="{root}contact/index.html">Get in touch</a> {resume_btn}</p>
     </div>
     <aside class="facts">
@@ -596,7 +599,7 @@ def about():
     <h2>Experience</h2>
     <ol class="timeline">
       <li><span class="when">Jun to Dec 2026</span><div><h3>Product Design Co-op, Cuisinart (Conair)</h3><p>Advanced Concepts Engineering. Supported Coffee, Cooking, and Food-Prep teams with ideation, proof-of-concept builds, and DFM/FEA. Worked with Marketing and Industrial Design on electric cookware, tested appliance prototypes and new technologies, and worked with overseas manufacturing teams. Built <a href="{root}work/chuck/index.html">CHUCK</a>.</p></div></li>
-      <li><span class="when">Jan 2026 to present</span><div><h3>Lead Red Vest, Northeastern FYELIC</h3><p>Run and facilitate first-year engineering workspace projects. Sept 2024 to Apr 2025 as a Red Vest: tutor and intermediary for students using machinery and software, supporting 850+ students per semester.</p></div></li>
+      <li><span class="when">Jan 2026 to present</span><div><h3>Lead Red Vest, Northeastern University FYELIC</h3><p>Run and facilitate first-year engineering workspace projects. Sept 2024 to Apr 2025 as a Red Vest: tutor and intermediary for students using machinery and software, supporting 850+ students per semester.</p></div></li>
       <li><span class="when">Jul to Dec 2025</span><div><h3>Co-op Technical Specialist, NU College of Engineering</h3><p>Trained 50+ student workers, moved the department to MicroPython and Raspberry Pi Picos, applied universal design to improve accessibility, and maintained makerspace tools. Won the university-wide Student-Worker of the Year award.</p></div></li>
       <li><span class="when">Oct 2025 to present</span><div><h3>First-Year Engineering Sustainability Initiative</h3><p>Helped secure $5,000 in university grant funding, and assembled 3D printers, plastic shredders, and filament extruders to turn plastic waste into reusable material.</p></div></li>
     </ol>
@@ -614,7 +617,7 @@ def about():
   </div>
 </section>
 """
-    write("about/index.html", head("About | Caroline Vooss", "Caroline Vooss: mechanical engineering and experience design student at Northeastern. Education, experience, and skills.", root)
+    write("about/index.html", head("About | Caroline Vooss", "Caroline Vooss: Mechanical Engineering and experience design student at Northeastern University. Education, experience, and skills.", root)
           + nav(root, "about") + body + footer(root))
 
 

@@ -47,8 +47,6 @@ p { margin: 0 0 1em; }
 .links { display: flex; gap: 22px; align-items: center; }
 .links a { color: var(--ink); text-decoration: none; font-weight: 500; padding: 6px 2px; border-bottom: 2px solid transparent; }
 .links a:hover, .links a[aria-current] { border-bottom-color: var(--coral); color: var(--ink); }
-.links .nav-resume { background: var(--ink); color: var(--paper); padding: 6px 14px; border-radius: 999px; border: 0; }
-.links .nav-resume:hover { background: var(--coral-deep); color: #fff; }
 .menu-btn { display: none; font: 500 .8rem var(--mono); text-transform: uppercase; letter-spacing: .08em; background: transparent; color: var(--ink); border: 1px solid var(--ink); border-radius: 999px; padding: 8px 14px; cursor: pointer; }
 
 /* buttons, pills */
